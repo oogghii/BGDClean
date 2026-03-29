@@ -1,0 +1,153 @@
+/* ── CSS custom properties ────────────────────────────────────────── */
+:root {
+  --bgd-blue: #366EB6;
+  --bgd-cyan: #6BCADD;
+}
+
+/* ── Focus ring ──────────────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--bgd-cyan);
+  outline-offset: 3px;
+}
+
+/* ── Skeleton loader ─────────────────────────────────────────────── */
+@keyframes skeletonPulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.45; }
+}
+
+.skeleton-pulse { animation: skeletonPulse 1.5s ease-in-out infinite; }
+
+.skeleton-line {
+  background: #e2e8f0;
+  border-radius: 2px;
+  height: 12px;
+  display: block;
+}
+
+.skeleton-block {
+  background: #e2e8f0;
+  display: block;
+}
+
+/* ── Button shine sweep ──────────────────────────────────────────── */
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shine::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -110%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.18) 50%,
+    transparent 100%
+  );
+  transform: skewX(-20deg);
+  transition: none;
+  pointer-events: none;
+}
+
+.btn-shine:hover::after {
+  left: 160%;
+  transition: left 0.55s ease;
+}
+
+/* ── Scroll reveal ───────────────────────────────────────────────── */
+.qol-reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+
+.qol-reveal.qol-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Animation delays (replaces inline style="animation-delay:…") ── */
+.anim-d-0   { animation-delay: 0s;     animation-fill-mode: both; }
+.anim-d-1   { animation-delay: 0.15s;  animation-fill-mode: both; }
+.anim-d-2   { animation-delay: 0.3s;   animation-fill-mode: both; }
+.anim-d-3   { animation-delay: 0.45s;  animation-fill-mode: both; }
+.anim-d-100 { animation-delay: 0.1s;   animation-fill-mode: both; }
+.anim-d-200 { animation-delay: 0.2s;   animation-fill-mode: both; }
+
+/* ── Portfolio : img-comparison-slider ──────────────────────────── */
+img-comparison-slider {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+img-comparison-slider::part(divider) {
+  width: 2px;
+  background: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.35);
+}
+
+img-comparison-slider::part(handle) {
+  border: 2px solid var(--bgd-blue);
+  background: white;
+  box-shadow: 0 2px 12px rgba(54, 110, 182, 0.3);
+}
+
+img-comparison-slider img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ── Portfolio : Wrapper hauteur fixe ───────────────────────────── */
+.slider-wrap {
+  position: relative;
+  width: 100%;
+  background: #e2e8f0;
+}
+
+.slider-wrap--tall { padding-top: 62.5%; } /* 16:10 */
+.slider-wrap--med  { padding-top: 75%;   } /* 4:3  */
+.slider-wrap--sq   { padding-top: 100%;  } /* 1:1  */
+
+.slider-wrap img-comparison-slider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* ── Portfolio : Labels avant / après ───────────────────────────── */
+.badge {
+  position: absolute;
+  bottom: 12px;
+  z-index: 10;
+  font-family: 'Syncopate', sans-serif;
+  font-weight: 700;
+  font-size: 8px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  pointer-events: none;
+}
+
+.badge--avant { left: 12px;  background: rgba(15, 23, 42, 0.72); color: #fff; }
+.badge--apres { right: 12px; background: var(--bgd-blue);        color: #fff; }
+
+/* ── Portfolio : Reveal au scroll ───────────────────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.in { opacity: 1; transform: none; }
+.reveal.d1 { transition-delay: 0.12s; }
+.reveal.d2 { transition-delay: 0.24s; }

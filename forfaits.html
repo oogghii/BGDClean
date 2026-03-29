@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth antialiased">
+<head>
+  <meta charset="UTF-8" />
+  <title>BGD.CLEAN | Nos Forfaits</title>
+  <meta name="description" content="Tarifs et forfaits de detailing automobile. Choisissez l'excellence." />
+  <link rel="icon" href="images/logo-bg.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind.config.js"></script>
+  <link rel="stylesheet" href="css/qol.css">
+</head>
+
+<body class="bg-white text-slate-800 min-h-screen flex flex-col selection:bg-bgd-cyan selection:text-white font-sans overflow-x-hidden">
+
+  <div id="header-root"></div>
+
+  <main class="flex-grow pt-20 lg:pt-28">
+
+    <!-- ══ FORFAITS ════════════════════════════════════════════════ -->
+    <section class="pb-20 px-6">
+      <div class="max-w-4xl mx-auto text-center mb-20 animate-fade-in-up mt-8 md:mt-12">
+        <div class="flex justify-center mb-6">
+          <span class="inline-block py-2 px-4 border border-blue-100 bg-blue-50/50 text-bgd-blue text-[10px] font-bold tracking-[0.2em] uppercase">
+            Transparence Totale
+          </span>
+        </div>
+
+        <h1 class="text-4xl md:text-6xl font-display font-bold text-slate-900 mb-6 uppercase tracking-tight">
+          Choisir <span class="text-transparent bg-clip-text bg-gradient-to-r from-bgd-blue to-bgd-cyan">L'Excellence</span>
+        </h1>
+
+        <p class="text-slate-500 text-sm md:text-base font-light max-w-xl mx-auto leading-relaxed">
+          Deux formules étudiées pour répondre à chaque besoin. Du simple rafraîchissement à la rénovation clinique.
+        </p>
+      </div>
+
+      <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 px-4 md:px-0">
+
+        <!-- Forfait Essentiel -->
+        <div class="group relative bg-white border border-slate-200 p-8 md:p-10 flex flex-col items-start hover:border-bgd-cyan/30 hover:shadow-xl hover:shadow-blue-100/50 transition-all duration-300 animate-fade-in-up anim-d-100">
+
+          <div class="flex justify-between items-center w-full mb-6">
+            <h3 class="text-xs font-bold uppercase tracking-[0.2em] text-slate-400">Entretien Courant</h3>
+          </div>
+
+          <div class="flex flex-col mb-2">
+            <div class="flex items-baseline gap-1 mt-1">
+              <span class="text-5xl font-display font-bold text-slate-900">50</span>
+              <span class="text-xl font-bold text-slate-900">€</span>
+            </div>
+          </div>
+
+          <h2 class="text-xl font-bold text-slate-900 mb-8">L'Essentiel</h2>
+
+          <p class="text-sm text-slate-500 leading-relaxed mb-8 min-h-[60px]">
+            Le nettoyage idéal pour un véhicule entretenu régulièrement. Propreté visuelle immédiate.
+          </p>
+
+          <ul class="space-y-4 w-full mb-10">
+            <li class="flex items-start gap-3 text-sm text-slate-700">
+              <svg class="w-5 h-5 text-slate-300 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              Aspiration complète (Habitacle + Coffre)
+            </li>
+            <li class="flex items-start gap-3 text-sm text-slate-700">
+              <svg class="w-5 h-5 text-slate-300 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              Dépoussiérage des plastiques & TDB
+            </li>
+            <li class="flex items-start gap-3 text-sm text-slate-700">
+              <svg class="w-5 h-5 text-slate-300 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              Nettoyage vitres intérieures
+            </li>
+            <li class="flex items-start gap-3 text-sm text-slate-700">
+              <svg class="w-5 h-5 text-slate-300 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              Dressing pneus (Offert)
+            </li>
+          </ul>
+
+          <button id="btn-essentiel" type="button"
+            class="mt-auto w-full py-4 border border-slate-200 text-slate-900 text-[10px] font-bold uppercase tracking-[0.2em] text-center hover:bg-bgd-blue hover:text-white hover:border-bgd-blue transition-all">
+            Sélectionner
+          </button>
+        </div>
+
+        <!-- Forfait Intégral -->
+        <div class="relative bg-slate-50 border-2 border-bgd-blue p-8 md:p-10 flex flex-col items-start shadow-2xl shadow-blue-100/50 transform md:-translate-y-4 animate-fade-in-up anim-d-200">
+
+          <div class="absolute top-0 right-0 bg-bgd-blue text-white text-[9px] font-bold uppercase tracking-widest py-1.5 px-3">
+            Recommandé
+          </div>
+
+          <div class="flex justify-between items-center w-full mb-4 pr-10">
+            <h3 class="text-xs font-bold uppercase tracking-[0.2em] text-bgd-blue">Rénovation Profonde</h3>
+            <span class="bg-blue-100 text-bgd-blue text-[10px] font-bold px-2 py-1 uppercase tracking-wider border border-blue-200">-25% Lancement</span>
+          </div>
+
+          <div class="w-full mb-4 py-2 px-3 bg-white border border-blue-100 rounded flex items-center justify-between gap-2">
+            <span class="text-[9px] uppercase tracking-widest text-slate-400">Offre valable encore :</span>
+            <div id="countdown" class="flex gap-2 font-mono text-xs font-bold text-bgd-blue tabular-nums">
+              Chargement...
+            </div>
+          </div>
+
+          <div class="flex flex-col mb-2">
+            <div class="flex items-center gap-3">
+              <span class="text-sm text-slate-300 font-medium line-through decoration-slate-300 decoration-1">107 €</span>
+            </div>
+            <div class="flex items-baseline gap-1 mt-1">
+              <span class="text-5xl font-display font-bold text-slate-900">80</span>
+              <span class="text-xl font-bold text-slate-900">€</span>
+            </div>
+            <p class="text-[9px] text-slate-400 mt-1">*Tarif de lancement valable jusqu'au 21/03/2026</p>
+          </div>
+
+          <h2 class="text-xl font-bold text-slate-900 mb-8">L'Intégral</h2>
+
+          <p class="text-sm text-slate-500 leading-relaxed mb-8 min-h-[60px]">
+            La remise à neuf complète. Traitement des taches, des odeurs et protection des matériaux nobles.
+          </p>
+
+          <ul class="space-y-4 w-full mb-10">
+            <li class="flex items-start gap-3 text-sm text-slate-900 font-medium">
+              <svg class="w-5 h-5 text-bgd-blue shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              Tout le forfait "Essentiel" inclus
+            </li>
+            <li class="flex items-start gap-3 text-sm text-slate-700">
+              <svg class="w-5 h-5 text-bgd-cyan shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              <span class="border-b border-blue-100 pb-0.5">Shampouinage</span> sièges & tapis
+            </li>
+            <li class="flex items-start gap-3 text-sm text-slate-700">
+              <svg class="w-5 h-5 text-bgd-cyan shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              Nettoyage & Soin des Cuirs (Baume)
+            </li>
+            <li class="flex items-start gap-3 text-sm text-slate-700">
+              <svg class="w-5 h-5 text-bgd-cyan shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              Dressing plastiques (Mat/Antistatique)
+            </li>
+            <li class="flex items-start gap-3 text-sm text-slate-700">
+              <svg class="w-5 h-5 text-bgd-cyan shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              Parfum habitacle Premium
+            </li>
+          </ul>
+
+          <button id="btn-integral" type="button"
+            class="btn-shine mt-auto w-full py-4 bg-bgd-blue text-white text-[10px] font-bold uppercase tracking-[0.2em] text-center hover:bg-bgd-cyan transition-all shadow-xl shadow-blue-200/50">
+            Réserver ce Forfait
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ══ RÉSERVATION ══════════════════════════════════════════════ -->
+    <section id="reservation" class="bg-slate-50 border-t border-slate-100 py-20 px-6 scroll-mt-28">
+      <div class="max-w-6xl mx-auto">
+
+        <div class="text-center mb-12">
+          <p class="text-[10px] uppercase tracking-[0.4em] text-bgd-blue font-bold mb-4">Réservation en ligne</p>
+          <h2 class="text-3xl md:text-5xl font-display font-bold text-slate-900 uppercase tracking-tight">
+            Votre créneau
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+
+          <!-- ── Colonne gauche : grille de créneaux ──────────────── -->
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.3em] text-slate-400 font-bold mb-4">1. Choisissez un créneau</p>
+            <div id="slot-grid" class="grid grid-cols-2 gap-2 max-h-[440px] overflow-y-auto pr-1">
+              <!-- Rempli par booking.js -->
+            </div>
+          </div>
+
+          <!-- ── Colonne droite : options + formulaire + total ─────── -->
+          <div class="bg-white border border-slate-100 p-8 shadow-sm flex flex-col gap-7">
+
+            <!-- Forfait toggle -->
+            <div>
+              <p class="text-[10px] uppercase tracking-[0.3em] text-slate-400 font-bold mb-4">2. Votre forfait</p>
+              <div class="flex gap-2">
+                <button id="toggle-essentiel" type="button"
+                  class="flex-1 py-2.5 text-[10px] font-bold uppercase tracking-wider border transition-all">
+                  Essentiel — 50€
+                </button>
+                <button id="toggle-integral" type="button"
+                  class="flex-1 py-2.5 text-[10px] font-bold uppercase tracking-wider border transition-all">
+                  Intégral — 80€
+                </button>
+              </div>
+            </div>
+
+            <!-- Suppléments -->
+            <div>
+              <p class="text-[10px] uppercase tracking-[0.3em] text-slate-400 font-bold mb-4">3. Suppléments</p>
+              <div class="space-y-3">
+                <label class="flex items-center gap-3 cursor-pointer group">
+                  <input type="checkbox" id="opt-sale" class="w-4 h-4 accent-[#366EB6]">
+                  <span class="text-xs text-slate-700 group-hover:text-slate-900 transition-colors">
+                    Véhicule très sale
+                    <span class="text-slate-400 font-light ml-1">+5 € · +15 min</span>
+                  </span>
+                </label>
+                <label class="flex items-center gap-3 cursor-pointer group">
+                  <input type="checkbox" id="opt-poils" class="w-4 h-4 accent-[#366EB6]">
+                  <span class="text-xs text-slate-700 group-hover:text-slate-900 transition-colors">
+                    Poils d'animaux
+                    <span class="text-slate-400 font-light ml-1">+5 € · +15 min</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Informations client -->
+            <div class="space-y-4">
+              <p class="text-[10px] uppercase tracking-[0.3em] text-slate-400 font-bold">4. Vos informations</p>
+              <div class="grid grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-[9px] uppercase tracking-[0.2em] text-slate-400 font-bold mb-2">Prénom</label>
+                  <input type="text" id="field-prenom"
+                    class="w-full bg-white border-b-2 border-slate-200 px-2 py-2 text-slate-900 text-sm focus:outline-none focus:border-bgd-blue transition-colors placeholder-slate-300"
+                    placeholder="Jean">
+                </div>
+                <div>
+                  <label class="block text-[9px] uppercase tracking-[0.2em] text-slate-400 font-bold mb-2">Nom</label>
+                  <input type="text" id="field-nom"
+                    class="w-full bg-white border-b-2 border-slate-200 px-2 py-2 text-slate-900 text-sm focus:outline-none focus:border-bgd-blue transition-colors placeholder-slate-300"
+                    placeholder="Dupont">
+                </div>
+              </div>
+              <div>
+                <label class="block text-[9px] uppercase tracking-[0.2em] text-slate-400 font-bold mb-2">Téléphone</label>
+                <input type="tel" id="field-tel"
+                  class="w-full bg-white border-b-2 border-slate-200 px-2 py-2 text-slate-900 text-sm focus:outline-none focus:border-bgd-blue transition-colors placeholder-slate-300"
+                  placeholder="06 00 00 00 00">
+              </div>
+              <div>
+                <label class="block text-[9px] uppercase tracking-[0.2em] text-slate-400 font-bold mb-2">Véhicule</label>
+                <input type="text" id="field-vehicule"
+                  class="w-full bg-white border-b-2 border-slate-200 px-2 py-2 text-slate-900 text-sm focus:outline-none focus:border-bgd-blue transition-colors placeholder-slate-300"
+                  placeholder="Peugeot 308 Grise">
+              </div>
+            </div>
+
+            <!-- Créneau sélectionné -->
+            <div id="selected-slot-banner" class="hidden bg-blue-50/50 border border-blue-100 p-3">
+              <p class="text-[9px] uppercase tracking-widest text-bgd-blue font-bold mb-0.5">Créneau sélectionné</p>
+              <p id="selected-slot-label" class="text-xs text-slate-700 font-medium"></p>
+            </div>
+
+            <!-- Total + CTA -->
+            <div class="border-t border-slate-100 pt-5">
+              <div class="flex items-end justify-between gap-4">
+                <div>
+                  <p class="text-[9px] uppercase tracking-widest text-slate-400 font-bold mb-1">Total estimé</p>
+                  <div class="flex items-baseline gap-3">
+                    <span id="total-prix" class="text-3xl font-display font-bold text-slate-900">50 €</span>
+                    <span class="text-xs text-slate-400">·</span>
+                    <span id="total-duree" class="text-sm font-mono text-slate-500">2h</span>
+                  </div>
+                </div>
+                <button id="btn-reserver" type="button"
+                  class="btn-shine shrink-0 px-8 py-4 bg-bgd-blue text-white font-bold text-[10px] uppercase tracking-[0.2em] hover:bg-bgd-cyan transition-all shadow-xl shadow-blue-200 hover:-translate-y-0.5">
+                  Confirmer
+                </button>
+              </div>
+              <p class="text-[9px] text-slate-400 mt-3 font-light">
+                En confirmant, vous vous engagez à déposer votre véhicule à l'heure convenue.
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-root"></div>
+
+  <!-- Toast notifications -->
+  <div id="toast-container" class="fixed top-24 right-6 z-[70] flex flex-col gap-3 pointer-events-none w-full max-w-xs"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/header.js"></script>
+  <script src="js/chrono.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/qol.js"></script>
+</body>
+
+</html>

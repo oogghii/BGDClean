@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth antialiased">
+<head>
+  <meta charset="UTF-8" />
+  <title>BGD.CLEAN | Galerie</title>
+  <meta name="description" content="Avant / après — découvrez les transformations réalisées par BGD.CLEAN." />
+  <link rel="icon" href="images/logo-bg.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://unpkg.com/img-comparison-slider@8/dist/styles.css" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind.config.js"></script>
+  <link rel="stylesheet" href="css/qol.css">
+</head>
+
+<body class="bg-white text-slate-800 min-h-screen flex flex-col selection:bg-bgd-cyan selection:text-white font-sans overflow-x-hidden">
+
+  <div id="header-root"></div>
+
+  <!-- ══ HERO ════════════════════════════════════════════════════ -->
+  <section class="bg-slate-900 pt-44 pb-20 px-6">
+    <div class="max-w-4xl mx-auto">
+      <p class="text-[10px] uppercase tracking-[0.4em] text-bgd-cyan font-bold mb-5">Résultats · Avant & Après</p>
+      <h1 class="text-4xl md:text-6xl font-display font-bold text-white uppercase leading-tight tracking-tighter">
+        La preuve<br>
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-bgd-blue to-bgd-cyan">par l'image.</span>
+      </h1>
+      <p class="mt-5 text-slate-400 text-sm font-light max-w-md leading-relaxed">
+        Glissez le curseur pour comparer chaque véhicule avant et après intervention.
+      </p>
+      <div class="mt-8 flex items-center gap-3 text-slate-500">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+        </svg>
+        <span class="text-[10px] uppercase tracking-[0.3em] font-bold">Glissez le curseur</span>
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ GALERIE ═════════════════════════════════════════════════ -->
+  <!--
+    IMAGES ATTENDUES dans votre dossier images/ :
+      avant1.webp / apres1.webp  →  Sièges Tissus
+      avant2.webp / apres2.webp  →  Sellerie Cuir
+      avant3.webp / apres3.webp  →  Plastiques & TDB
+      avant4.webp / apres4.webp  →  Tapis & Moquette
+      avant5.webp / apres5.webp  →  Vitres Intérieures
+      avant6.webp / apres6.webp  →  Coffre Complet
+  -->
+  <main class="flex-grow bg-white">
+    <div class="max-w-[1400px] mx-auto px-6 lg:px-12 py-16 md:py-24 space-y-6 md:space-y-8">
+
+      <!-- ── Ligne 1 : grande gauche + 2 droite ───────────── -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8">
+
+        <div class="reveal">
+          <div class="slider-wrap slider-wrap--tall">
+            <img-comparison-slider value="45">
+              <img slot="first"  src="images/avant1.webp" alt="Avant">
+              <img slot="second" src="images/apres1.webp" alt="Après">
+            </img-comparison-slider>
+            <span class="badge badge--avant">Avant</span>
+            <span class="badge badge--apres">Après</span>
+          </div>
+          <div class="py-4 border-b border-slate-100 flex justify-between items-start">
+            <div>
+              <p class="text-[9px] uppercase tracking-[0.25em] text-bgd-blue font-bold mb-1">Forfait Intégral</p>
+              <h3 class="font-display font-bold text-sm uppercase tracking-tight text-slate-900">Sièges Tissus</h3>
+              <p class="text-xs text-slate-400 mt-1.5 font-light">Shampouinage par injection-extraction. Taches éliminées, fibres ravivées.</p>
+            </div>
+            <span class="text-[9px] font-bold tracking-widest text-slate-200 ml-4 shrink-0">01</span>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-6 md:gap-8">
+
+          <div class="reveal d1">
+            <div class="slider-wrap slider-wrap--med">
+              <img-comparison-slider value="40">
+                <img slot="first"  src="images/avant2.webp" alt="Avant">
+                <img slot="second" src="images/apres2.webp" alt="Après">
+              </img-comparison-slider>
+              <span class="badge badge--avant">Avant</span>
+              <span class="badge badge--apres">Après</span>
+            </div>
+            <div class="py-4 border-b border-slate-100 flex justify-between items-start">
+              <div>
+                <p class="text-[9px] uppercase tracking-[0.25em] text-bgd-blue font-bold mb-1">Soin Cuir</p>
+                <h3 class="font-display font-bold text-sm uppercase tracking-tight text-slate-900">Sellerie Cuir</h3>
+                <p class="text-xs text-slate-400 mt-1.5 font-light">Nettoyage pH neutre, hydratation au baume.</p>
+              </div>
+              <span class="text-[9px] font-bold tracking-widest text-slate-200 ml-4 shrink-0">02</span>
+            </div>
+          </div>
+
+          <div class="reveal d2">
+            <div class="slider-wrap slider-wrap--med">
+              <img-comparison-slider value="50">
+                <img slot="first"  src="images/avant3.webp" alt="Avant">
+                <img slot="second" src="images/apres3.webp" alt="Après">
+              </img-comparison-slider>
+              <span class="badge badge--avant">Avant</span>
+              <span class="badge badge--apres">Après</span>
+            </div>
+            <div class="py-4 border-b border-slate-100 flex justify-between items-start">
+              <div>
+                <p class="text-[9px] uppercase tracking-[0.25em] text-bgd-blue font-bold mb-1">Détourage Vapeur</p>
+                <h3 class="font-display font-bold text-sm uppercase tracking-tight text-slate-900">Plastiques & TDB</h3>
+                <p class="text-xs text-slate-400 mt-1.5 font-light">Dressing mat antistatique. Aspect neuf sans effet gras.</p>
+              </div>
+              <span class="text-[9px] font-bold tracking-widest text-slate-200 ml-4 shrink-0">03</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ── Ligne 2 : 3 cartes égales ────────────────────── -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+
+        <div class="reveal">
+          <div class="slider-wrap slider-wrap--sq">
+            <img-comparison-slider value="45">
+              <img slot="first"  src="images/avant4.webp" alt="Avant">
+              <img slot="second" src="images/apres4.webp" alt="Après">
+            </img-comparison-slider>
+            <span class="badge badge--avant">Avant</span>
+            <span class="badge badge--apres">Après</span>
+          </div>
+          <div class="py-4 border-b border-slate-100 flex justify-between items-start">
+            <div>
+              <p class="text-[9px] uppercase tracking-[0.25em] text-bgd-blue font-bold mb-1">Essentiel</p>
+              <h3 class="font-display font-bold text-sm uppercase tracking-tight text-slate-900">Tapis & Moquette</h3>
+              <p class="text-xs text-slate-400 mt-1.5 font-light">Aspiration haute puissance et brossage profond.</p>
+            </div>
+            <span class="text-[9px] font-bold tracking-widest text-slate-200 ml-4 shrink-0">04</span>
+          </div>
+        </div>
+
+        <div class="reveal d1">
+          <div class="slider-wrap slider-wrap--sq">
+            <img-comparison-slider value="40">
+              <img slot="first"  src="images/avant5.webp" alt="Avant">
+              <img slot="second" src="images/apres5.webp" alt="Après">
+            </img-comparison-slider>
+            <span class="badge badge--avant">Avant</span>
+            <span class="badge badge--apres">Après</span>
+          </div>
+          <div class="py-4 border-b border-slate-100 flex justify-between items-start">
+            <div>
+              <p class="text-[9px] uppercase tracking-[0.25em] text-bgd-blue font-bold mb-1">Essentiel</p>
+              <h3 class="font-display font-bold text-sm uppercase tracking-tight text-slate-900">Vitres Intérieures</h3>
+              <p class="text-xs text-slate-400 mt-1.5 font-light">Nettoyage antistatique sans traces. Visibilité maximale.</p>
+            </div>
+            <span class="text-[9px] font-bold tracking-widest text-slate-200 ml-4 shrink-0">05</span>
+          </div>
+        </div>
+
+        <div class="reveal d2">
+          <div class="slider-wrap slider-wrap--sq">
+            <img-comparison-slider value="50">
+              <img slot="first"  src="images/avant6.webp" alt="Avant">
+              <img slot="second" src="images/apres6.webp" alt="Après">
+            </img-comparison-slider>
+            <span class="badge badge--avant">Avant</span>
+            <span class="badge badge--apres">Après</span>
+          </div>
+          <div class="py-4 border-b border-slate-100 flex justify-between items-start">
+            <div>
+              <p class="text-[9px] uppercase tracking-[0.25em] text-bgd-blue font-bold mb-1">Intégral</p>
+              <h3 class="font-display font-bold text-sm uppercase tracking-tight text-slate-900">Coffre Complet</h3>
+              <p class="text-xs text-slate-400 mt-1.5 font-light">Compartiment coffre, joints et habillages inclus.</p>
+            </div>
+            <span class="text-[9px] font-bold tracking-widest text-slate-200 ml-4 shrink-0">06</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── CTA ─────────────────────────────────────────────── -->
+    <section class="border-t border-slate-100 bg-slate-50 py-20 px-6 text-center">
+      <p class="text-[10px] uppercase tracking-[0.4em] text-bgd-blue font-bold mb-4">Votre véhicule est le prochain</p>
+      <h2 class="text-2xl md:text-4xl font-display font-bold text-slate-900 uppercase tracking-tight mb-8">
+        Prêt pour la<br>transformation ?
+      </h2>
+      <a href="forfaits.html#reservation"
+        class="inline-flex items-center gap-3 px-10 py-4 bg-bgd-blue text-white text-[11px] font-bold uppercase tracking-[0.2em] hover:bg-bgd-cyan transition-all shadow-xl shadow-blue-200 hover:-translate-y-0.5">
+        Réserver un créneau
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+        </svg>
+      </a>
+    </section>
+  </main>
+
+  <div id="footer-root"></div>
+
+  <script src="https://unpkg.com/img-comparison-slider@8/dist/index.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/header.js"></script>
+  <script src="js/portfolio.js"></script>
+  <script src="js/qol.js"></script>
+</body>
+</html>
